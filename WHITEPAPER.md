@@ -1,26 +1,21 @@
-# INNOV Blockchain & Tokenomics Whitepaper
+# SKY4 Cryptocurrency Whitepaper
 
 ## Overview
-INNOV is a next-generation Proof-of-Stake blockchain designed for enterprise-grade IT automation, secure transactions, and high-speed decentralized services.
+Sky 4 (SKY4) is an innovative EVM-based cryptocurrency with deflationary tokenomics and a staking protocol for community rewards.
 
 ## Tokenomics
-- Total Supply: 1,000,000,000 INN
-- Deflationary burn mechanism
-- Dynamic staking APY
-- Treasury controlled by governance
-- Ecosystem grants to fund developers
+- Total Supply: 1,000,000,000 SKY4
+- Transfer fee: 0.02% (half burned, half to treasury)
+- Staking rewards: SKY4 rewarded to stakers proportionally
 
 ## Features
-- Privacy optional (zk transactions)
-- Cross-chain compatibility
-- Staking + governance
-- Developer SDK
-- Auto-liquidity & fee-burn engine
+- Deflationary token
+- Staking & rewards
+- Upgradeable smart contracts
+- Governance-ready
 
-## Architecture
-- EVM-compatible chain
-- Validator nodes via PoS
-- Low gas fees
-- Secure slashing mechanism
-
-(Expand this later)
+## Roadmap
+- Mainnet deployment
+- Staking dashboard UI
+- Governance contracts
+- Audits and security enhancements

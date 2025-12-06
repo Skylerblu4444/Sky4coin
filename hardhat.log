@@ -1,0 +1,40 @@
+Error HH604: Error running JSON-RPC server: Cannot find module '@nomicfoundation/edr-android-arm64'
+Require stack:
+- /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/@nomicfoundation/edr/index.js
+- /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/internal/hardhat-network/provider/provider.js
+- /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/internal/core/providers/construction.js
+- /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/internal/core/runtime-environment.js
+- /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/internal/cli/cli.js
+- /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/internal/cli/bootstrap.js
+
+HardhatError: HH604: Error running JSON-RPC server: Cannot find module '@nomicfoundation/edr-android-arm64'
+Require stack:
+- /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/@nomicfoundation/edr/index.js
+- /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/internal/hardhat-network/provider/provider.js
+- /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/internal/core/providers/construction.js
+- /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/internal/core/runtime-environment.js
+- /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/internal/cli/cli.js
+- /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/internal/cli/bootstrap.js
+    at SimpleTaskDefinition.action (/data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/src/builtin-tasks/node.ts:372:17)
+    at Environment._runTaskDefinition (/data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/src/internal/core/runtime-environment.ts:351:14)
+    at Environment.run (/data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/src/internal/core/runtime-environment.ts:184:14)
+    at main (/data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/src/internal/cli/cli.ts:325:7)
+
+    Caused by: Error: Cannot find module '@nomicfoundation/edr-android-arm64'
+    Require stack:
+    - /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/@nomicfoundation/edr/index.js
+    - /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/internal/hardhat-network/provider/provider.js
+    - /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/internal/core/providers/construction.js
+    - /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/internal/core/runtime-environment.js
+    - /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/internal/cli/cli.js
+    - /data/data/com.termux/files/home/InnovativeBlockchain/node_modules/hardhat/internal/cli/bootstrap.js
+        at Function.Module._resolveFilename (node:internal/modules/cjs/loader:1383:15)
+        at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+        at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+        at Function.Module._load (node:internal/modules/cjs/loader:1192:37)
+        at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+        at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+        at Module.require (node:internal/modules/cjs/loader:1463:12)
+        at require (node:internal/modules/helpers:147:16)
+        at Object.<anonymous> (/data/data/com.termux/files/home/InnovativeBlockchain/node_modules/@nomicfoundation/edr/index.js:40:29)
+        at Module._compile (node:internal/modules/cjs/loader:1706:14)
